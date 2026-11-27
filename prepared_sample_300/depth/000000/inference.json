@@ -1,0 +1,48 @@
+{
+  "config": {
+    "frame_id": 0,
+    "left_sha256": "ae0701fe9a908c6d87441a26a4535777f1490ac8f7543d75de7c5117b9a4a588",
+    "right_sha256": "4d3562f595296f6226f5ef0a1e56793551d97b15e290d9f5f2fffdb43f633385",
+    "geometry_sha256": "0305588f2962c310776e81297bd5bf8ba72b4b7a3580c0533caf83c6917d001c",
+    "checkpoint": "/media/rasoul/830873c3-8201-4a0c-8abe-39d71bdf67d7/download/data-kidney-registration/IGEV-plusplus-main/pretrained_models/sceneflow.pth",
+    "checkpoint_sha256": "550227fb7b73cbe038149ab2c86884866e68af51db7e438e2485da7da3cff433",
+    "valid_iters": 16,
+    "precision_dtype": "float32",
+    "min_disparity": 0.0,
+    "max_depth": null,
+    "depth_units": "unspecified",
+    "depth_definition": "rectified-left camera Z",
+    "python": "/home/rasoul/anaconda3/envs/IGEV_plusplus/bin/python3.8",
+    "source_hashes": {
+      "core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "core/extractor.py": "cd899433d644d8a920ff7efb1f7f8a2393878f8764a1b80c1ed1c323c3a21763",
+      "core/geometry.py": "fcc9185068e7914602541498e702f7706f76be36323869044b01b4b48222d60a",
+      "core/igev_stereo.py": "8798576d3f2490d8443e513650c30832b88d8ee3dcf6e1b853de1a5b014dd7e3",
+      "core/stereo_datasets.py": "b8f447eccbbe05c97e630ae42c98fb55e3f9430fc271073aaf5a76fe0e9c037d",
+      "core/submodule.py": "f23ba92636965c68e1ec18e0f68e96647c6f4dc5902b7480d569a9f31071ac70",
+      "core/update.py": "5971b2cd4ee0566ef3dadc5b997d828292edb1bea09cf518060040a612faced8",
+      "core/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "core/utils/augmentor.py": "ac70e8f2f59af07419377dd651ec8aee83143ae66ad358da18f7270d7ec24277",
+      "core/utils/frame_utils.py": "8398da8232c4c4391c82f95cdaa8b1c460b7032e1edbba28eb4f4de1df31b807",
+      "core/utils/utils.py": "5de20d1002b49b836cf7381ca52b3b62d6ce17eac98a4bbf05b0fddc06e19cb0",
+      "demo_imgs.py": "f2456c097c9fc2b7bce9d9885275eff9669513c6989530fff61fc1ed494aa084",
+      "disparity_to_pointcloud.py": "be1fda300712abb9ba157e56c9a4d36594ee3971326532a267136c99685acdee"
+    }
+  },
+  "valid_pixels": 1227160,
+  "outputs": {
+    "disparity.npy": "cf6c870ff596d976556eff8050f1c19fd5d88cce27bdd90f98410bfaf42033b4",
+    "depth.npy": "fbf7116800ab51716493581672703d6937a2f777f2a9c07d898497b401f764b1",
+    "valid_mask.png": "cbea5a20a512515a8fe0e5bfff345f2dedf23aa94c56ab235be37020599df48c",
+    "disparity_preview.png": "410bfc722f1f593ec550bb6f3235cdff6f9efa4add32ceea681504c36eda6ffa",
+    "rectified_left.ply": "800ec930a9ed59ce3431b19cdd9cf814ff021e513f4faeee99d88d4cfc8574a1",
+    "original_left.ply": "a63ce8736d89dca103dc0462ffdba15d0250b8c7bcd2c90f0f44788384598aae"
+  },
+  "pointclouds": {
+    "rectified_left.ply": "rectified-left camera coordinates",
+    "original_left.ply": "original-left camera coordinates",
+    "units": "unspecified",
+    "vertex_count": 1227160,
+    "colors": "RGB from rectified left image"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "frame_count": 300,
+  "source_frame_count": 1440,
+  "completed_frames": 300,
+  "left_video": "/media/rasoul/830873c3-8201-4a0c-8abe-39d71bdf67d7/Tracking-SurgAR/GT_Labeling/left.mp4",
+  "right_video": "/media/rasoul/830873c3-8201-4a0c-8abe-39d71bdf67d7/Tracking-SurgAR/GT_Labeling/right.mp4",
+  "left_video_sha256": "8f1187fa819db845b0e555f6fed44d9ae52c45e4589f3d4bb840feb67797a66f",
+  "right_video_sha256": "e055761ef20d91e32ad4229d49b9eae4dba5580a8b08728684835c2dcb51fe9a",
+  "calibration_sha256": "9ec09ce4abd5cbaa07372bf7f93277f2f7ca03ebbbc68c5aee6797a887348d90",
+  "geometry_sha256": "0305588f2962c310776e81297bd5bf8ba72b4b7a3580c0533caf83c6917d001c",
+  "image_size_wh": [
+    1280,
+    1024
+  ],
+  "depth_units": "unspecified",
+  "alpha": 0.0,
+  "synchronization": "user-confirmed; paired by decode index",
+  "frames_manifest": "frames.jsonl",
+  "opencv_version": "4.12.0",
+  "rectifier_sha256": "f5c30876436321975ada53281243ccd9d6b94f2846c1adcfdfb11bdd824a11a4",
+  "subset": {
+    "source_dataset": "prepared_sequence",
+    "first_frame_id": 0,
+    "last_frame_id": 299
+  }
+}

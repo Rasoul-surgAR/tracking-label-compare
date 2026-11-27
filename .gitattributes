@@ -1,0 +1,4 @@
+prepared_sample_300/**/*.png filter=lfs diff=lfs merge=lfs -text
+prepared_sample_300/**/*.npy filter=lfs diff=lfs merge=lfs -text
+prepared_sample_300/**/*.npz filter=lfs diff=lfs merge=lfs -text
+prepared_sample_300/**/*.ply filter=lfs diff=lfs merge=lfs -text

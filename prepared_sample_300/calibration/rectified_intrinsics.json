@@ -1,0 +1,64 @@
+{
+  "image_size_wh": [
+    1280,
+    1024
+  ],
+  "left_K": [
+    [
+      1165.1706081022962,
+      0.0,
+      472.94366455078125
+    ],
+    [
+      0.0,
+      1165.1706081022962,
+      509.43090438842773
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "right_K": [
+    [
+      1165.1706081022962,
+      0.0,
+      472.94366455078125
+    ],
+    [
+      0.0,
+      1165.1706081022962,
+      509.43090438842773
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "depth_units": "unspecified",
+  "alpha": 0.0,
+  "coordinate_frame": "rectified_left",
+  "depth_definition": "camera Z",
+  "pixel_coordinates": "x right, y down, integer coordinates at pixel centers",
+  "left_valid_roi_xywh": [
+    0,
+    0,
+    1280,
+    1024
+  ],
+  "right_valid_roi_xywh": [
+    0,
+    0,
+    1280,
+    1024
+  ]
+}
